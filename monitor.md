@@ -25,4 +25,4 @@
 > 1. stce.nuce.edu.vn
 > 1. tuyensinh2.nuce.edu.vn
 > 1. vlxd.nuce.edu.vn
-![alt](https://drive.google.com/file/d/1f2wYzm-hIj5ekqG58x0_dHnEc34cMaAV/view?usp=sharing)
+![alt](https://lh5.googleusercontent.com/n3EUOmZC9T8bvUvW1KAe5Pjk0qh-W0uJ-PX7TjZNAYhDtPHSjj99YreJDrVq1hKDdrp00upwBqqm9v3V_GhR=w2460-h1394-rw)
