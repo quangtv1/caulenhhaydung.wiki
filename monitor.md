@@ -4,25 +4,25 @@ Welcome to the caulenhhaydung wiki!
   - Các trang của Khoa bộ môn:  [http://srv-bomon.nuce.edu.vn:19999](http://srv-bomon.nuce.edu.vn:19999).
 * Thông tin cấu hình chi tiết:  https://github.com/quangtv1/caulenhhaydung
 * Danh sách các Website đang chạy trên SRV centos:
-  0. nuce.edu.vn
-  1. bmcau.nuce.edu.vn
-  2. bmcdnm.nuce.edu.vn
-  3. bmchkc.nuce.edu.vn
-  4. bmthicong.nuce.edu.vn
-  5. bmthxd.nuce.edu.vn
-  6. bmtracdia.nuce.edu.vn
-  7. bomoncau.nuce.edu.vn
-  8. congdoan.nuce.edu.vn
-  9. congtrinhbien.nuce.edu.vn
-  10. ctsv.nuce.edu.vn
-  11. cuusinhvien.nuce.edu.vn
-  12. gcei.nuce.edu.vn
-  13. htqt.nuce.edu.vn
-  14. icet.nuce.edu.vn
-  15. khcn.nuce.edu.vn
-  16. ktht.nuce.edu.vn
-  17. ktqh.nuce.edu.vn
-  18. pfiev.nuce.edu.vn
-  19. stce.nuce.edu.vn
-  20. tuyensinh2.nuce.edu.vn
-  21. vlxd.nuce.edu.vn
+- nuce.edu.vn
+- bmcau.nuce.edu.vn
+- bmcdnm.nuce.edu.vn
+- bmchkc.nuce.edu.vn
+- bmthicong.nuce.edu.vn
+- bmthxd.nuce.edu.vn
+- bmtracdia.nuce.edu.vn
+- bomoncau.nuce.edu.vn
+- congdoan.nuce.edu.vn
+- congtrinhbien.nuce.edu.vn
+- ctsv.nuce.edu.vn
+- cuusinhvien.nuce.edu.vn
+- gcei.nuce.edu.vn
+- htqt.nuce.edu.vn
+- icet.nuce.edu.vn
+- khcn.nuce.edu.vn
+- ktht.nuce.edu.vn
+- ktqh.nuce.edu.vn
+- pfiev.nuce.edu.vn
+- stce.nuce.edu.vn
+- tuyensinh2.nuce.edu.vn
+- vlxd.nuce.edu.vn
