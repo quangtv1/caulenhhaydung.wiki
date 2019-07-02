@@ -1,4 +1,3 @@
-
 * Giám sát hệ thống SRV real time chạy web (2-SRV)
   - Trang chủ:  [http://nuce.edu.vn:19999](http://nuce.edu.vn:19999).
   - Các trang của Khoa bộ môn:  [http://srv-bomon.nuce.edu.vn:19999](http://srv-bomon.nuce.edu.vn:19999).
@@ -26,3 +25,4 @@
 > 1. stce.nuce.edu.vn
 > 1. tuyensinh2.nuce.edu.vn
 > 1. vlxd.nuce.edu.vn
+![alt](https://drive.google.com/file/d/1f2wYzm-hIj5ekqG58x0_dHnEc34cMaAV/view?usp=sharing)
