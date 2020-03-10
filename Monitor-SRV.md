@@ -5,11 +5,14 @@
 
 CREATE DATABASE khcn_new CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 FLUSH PRIVILEGES;
+
 CREATE USER 'khcn_new'@'localhost' IDENTIFIED BY 'shggSF4#2';
 GRANT ALL PRIVILEGES ON khcn_new.* TO 'khcn_new'@'localhost';
 FLUSH PRIVILEGES;
+
 SET PASSWORD FOR 'khcn_new'@'localhost' = PASSWORD('shggSF4#2');
 FLUSH PRIVILEGES;
+
 mysql -u khcn_new -p -h localhost khcn_new < /home/nginx/domains/khcn.nuce.edu.vn/database.sql
 
 * Danh sách các Website đang chạy trên SRV centos:
